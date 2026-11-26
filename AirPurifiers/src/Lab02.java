@@ -2,9 +2,9 @@
 
 public class Lab02 {
     public static void main(String[] args) {
-        AirPurifier purifier1 = new AirPurifier("hacavkvacv", 3500, 25, 25, 50);
+        AirPurifier purifier1 = new AirPurifier("Hatari", 3500, 25, 25, 50);
 
-        AirPurifier purifier2 = new AirPurifier("vnasvohvio", 5000, 30, 30, 60);
+        AirPurifier purifier2 = new AirPurifier("xiaomi", 5000, 30, 30, 60);
 
         System.out.println("=== AirPurifier 1 ===");
 
